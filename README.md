@@ -47,4 +47,4 @@ npm test
 
 ## 开源许可证
 
-项目采用 [MIT License](LICENSE)。
+项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
